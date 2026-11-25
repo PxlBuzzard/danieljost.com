@@ -35,6 +35,7 @@ CLI looks for `astro.config.js`, `astro.config.mjs`, `astro.config.cjs`, and `as
 ### Project Structure
 
 Reference [project structure docs](https://docs.astro.build/en/basics/project-structure).
+
 - `src/*` - Project source code (components, pages, styles, images, etc.)
 - `src/pages` - **Required.** Defines all pages and routes.
 - `src/components` - Components (convention, not required).
@@ -112,21 +113,25 @@ const { title, body } = Astro.props;
 Deploy to your favorite server, serverless, or edge host with build adapters. Use an adapter to enable on-demand rendering in your Astro project.
 
 **Add [Node.js](https://docs.astro.build/en/guides/integrations-guide/node) adapter using astro add:**
+
 ```
 npx astro add node --yes
 ```
 
 **Add [Cloudflare](https://docs.astro.build/en/guides/integrations-guide/cloudflare) adapter using astro add:**
+
 ```
 npx astro add cloudflare --yes
 ```
 
 **Add [Netlify](https://docs.astro.build/en/guides/integrations-guide/netlify) adapter using astro add:**
+
 ```
 npx astro add netlify --yes
 ```
 
 **Add [Vercel](https://docs.astro.build/en/guides/integrations-guide/vercel) adapter using astro add:**
+
 ```
 npx astro add vercel --yes
 ```

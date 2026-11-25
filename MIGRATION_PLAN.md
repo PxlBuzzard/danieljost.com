@@ -71,6 +71,7 @@ interface Game {
 ```
 
 Implementation notes:
+
 - An empty `link` means the card is not clickable; do not render an empty anchor.
 - Audit every external link during migration. If the original page is stale or unavailable, replace `link` with a verified, representative `web.archive.org` snapshot instead of leaving a broken URL.
 - `thumb` is optional because the two newest games do not currently have thumbnails.
@@ -172,6 +173,7 @@ npm run preview
 ```
 
 Then verify:
+
 - all five routes return the expected page;
 - internal navigation and the PDF link work;
 - each stale external project URL points to a working, relevant Archive.org snapshot;
