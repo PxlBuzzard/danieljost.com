@@ -127,6 +127,12 @@ img {
   transition: border-color 160ms ease;
 }
 
+.hero img {
+  width: 100%;
+  aspect-ratio: 1080 / 380;
+  object-fit: cover;
+}
+
 .brand:hover img {
   border-color: var(--color-accent);
 }
@@ -157,6 +163,11 @@ img {
   transition:
     background-color 160ms ease,
     color 160ms ease;
+}
+
+.social-links a {
+  color: var(--color-muted);
+  font-weight: 700;
 }
 
 .nav-links a:hover,
@@ -195,12 +206,6 @@ img {
   margin-bottom: var(--space-4);
   border-radius: 5px;
   box-shadow: 0 0 8px #000;
-}
-
-.hero img {
-  width: 100%;
-  aspect-ratio: 1080 / 380;
-  object-fit: cover;
 }
 
 .hero-copy {
@@ -268,11 +273,6 @@ img {
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: var(--space-2);
-}
-
-.social-links a {
-  color: var(--color-muted);
-  font-weight: 700;
 }
 
 .resume-panel,
