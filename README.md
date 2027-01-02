@@ -4,8 +4,8 @@ The source for [danieljost.com](https://danieljost.com), built as a static [Astr
 
 ## Requirements
 
-- Node.js 22 or newer
-- npm
+- Node.js 22.23.4 or newer
+- npm 9.6.5 or newer
 
 ## Local development
 
@@ -27,6 +27,11 @@ npm run preview
 `npm run check` runs Astro's TypeScript/content diagnostics and Biome's formatter and linter checks. Biome is the project's only formatter and linter. Its complete Astro/HTML support is currently experimental, so `html.experimentalFullSupportEnabled` must remain enabled in `biome.json`.
 
 Use `npm run format` to format the repository and `npm run lint` to run lint rules only.
+
+## Dependency notes
+
+- `@emnapi/runtime` is pinned to 2.0.0-beta.3 to match the Astro language server's TSX converter and its WASM runtime. Revisit the pin when those dependencies are updated together.
+- TypeScript remains on 6.0.3: `@astrojs/check` does not yet support TypeScript 7.
 
 ## Deployment
 
